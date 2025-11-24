@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "openai-proxy.php": {
+      "runtime": "vercel-php@0.6.0"
+    }
+  },
+  "routes": [
+    {
+      "src": "/openai-proxy.php",
+      "dest": "/openai-proxy.php"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/openai-proxy.php"
+    }
+  ]
+}
